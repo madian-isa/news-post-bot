@@ -1,8 +1,7 @@
 {
   "date": "2026-12-03",
-  "count": 9,
+  "count": 10,
   "seen_urls": [
-    "https://cointelegraph.com/news/us-senators-genius-act-rules-favor-federal-stablecoin-issuers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/business/2026/11/19/north-korean-hackers-used-sky-s-stablecoin-system-putting-billions-at-freeze-risk",
     "https://www.coindesk.com/markets/2026/11/19/roundhill-scraps-solana-and-xrp-income-etfs-as-rival-funds-attract-just-usd12-million",
     "https://www.coindesk.com/markets/2026/11/19/trump-media-wants-to-clear-usd884-million-of-debt-without-selling-its-bitcoin",
@@ -101,7 +100,8 @@
     "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
     "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://investinglive.com/cryptocurrency/solana-extends-losses-as-quantum-computing-fears-add-to-mounting-macro-pressures-what-s-next/"
+    "https://investinglive.com/cryptocurrency/solana-extends-losses-as-quantum-computing-fears-add-to-mounting-macro-pressures-what-s-next/",
+    "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift"
   ],
   "posted_tickers": [
     "WLD",
@@ -112,6 +112,7 @@
     "XRP",
     "APE",
     "OPEN",
-    "SOL"
+    "SOL",
+    "ZEC"
   ]
 }
