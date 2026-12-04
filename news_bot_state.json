@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-04",
-  "count": 13,
+  "date": "2026-12-05",
+  "count": 1,
   "seen_urls": [
-    "https://www.coindesk.com/markets/2026/11/21/xrp-falls-10-as-long-bets-unwind-and-etf-assets-slip-below-usd1-billion",
     "https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated",
     "https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play",
     "https://cointelegraph.com/news/binance-hacker-600m-eth-routes-thorchain-chainflip?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -101,21 +100,10 @@
     "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
     "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
     "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-    "https://investinglive.com/cryptocurrency/zcash-emerges-as-safe-haven-in-the-crypto-space-after-major-quantum-resistant-upgrade/"
+    "https://investinglive.com/cryptocurrency/zcash-emerges-as-safe-haven-in-the-crypto-space-after-major-quantum-resistant-upgrade/",
+    "https://investinglive.com/cryptocurrency/bitcoin-continues-to-find-support-near-the-50k-level-what-does-that-mean-for-you-as-a-trader/"
   ],
   "posted_tickers": [
-    "BTC",
-    "SOL",
-    "ETH",
-    "APE",
-    "WLD",
-    "RED",
-    "STRK",
-    "TRUMP",
-    "XRP",
-    "MOVE",
-    "RUNE",
-    "ARK",
-    "ZEC"
+    "BTC"
   ]
 }
