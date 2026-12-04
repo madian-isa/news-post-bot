@@ -1,8 +1,7 @@
 {
   "date": "2026-12-05",
-  "count": 1,
+  "count": 2,
   "seen_urls": [
-    "https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated",
     "https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play",
     "https://cointelegraph.com/news/binance-hacker-600m-eth-routes-thorchain-chainflip?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/383756/gta-6-leaker-dangles-pc-port-15-million-crypto-pump",
@@ -101,9 +100,11 @@
     "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
     "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
     "https://investinglive.com/cryptocurrency/zcash-emerges-as-safe-haven-in-the-crypto-space-after-major-quantum-resistant-upgrade/",
-    "https://investinglive.com/cryptocurrency/bitcoin-continues-to-find-support-near-the-50k-level-what-does-that-mean-for-you-as-a-trader/"
+    "https://investinglive.com/cryptocurrency/bitcoin-continues-to-find-support-near-the-50k-level-what-does-that-mean-for-you-as-a-trader/",
+    "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "posted_tickers": [
-    "BTC"
+    "BTC",
+    "ETH"
   ]
 }
