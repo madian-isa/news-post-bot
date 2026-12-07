@@ -1,8 +1,7 @@
 {
   "date": "2026-12-07",
-  "count": 4,
+  "count": 5,
   "seen_urls": [
-    "https://decrypt.co/383800/tom-lee-ethereum-scarce-bitcoin-bitmine-buys-more",
     "https://investinglive.com/cryptocurrency/solana-recovers-some-ground-amid-general-short-covering-as-traders-await-new-catalysts/",
     "https://cointelegraph.com/news/google-wants-make-you-star-your-own-ai-slop-movies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/business/2026/11/24/btcs-sells-more-than-half-its-ether-to-repay-usd43-8-million-in-aave-debt",
@@ -101,12 +100,14 @@
     "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
     "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
     "https://cryptocurrencynews.com/crypto/kucoin-launches-crypto-cup-with-up-to-1400000-usdt-reward-pool-during-global-football-season/",
-    "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network"
+    "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+    "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "posted_tickers": [
     "BTC",
     "ETH",
     "USDT",
-    "XRP"
+    "XRP",
+    "NEAR"
   ]
 }
