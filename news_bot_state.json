@@ -1,8 +1,7 @@
 {
   "date": "2026-12-09",
-  "count": 1,
+  "count": 2,
   "seen_urls": [
-    "https://www.coindesk.com/markets/2026/11/25/ten-accounts-drove-all-of-the-xrp-ledger-s-trading-growth-last-quarter",
     "https://cointelegraph.com/markets/hyperliquid-hype-price-falls-abraxas-capital-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/fcc-authorizes-spacex-1m-satellites-orbital-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/markets/bitcoin-etfs-near-record-5-billion-monthly-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -101,9 +100,11 @@
     "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
     "https://investinglive.com/cryptocurrency/zcash-gives-back-bonsai-led-gains-as-macro-headwinds-continue-to-weigh-focus-shifts-to-the-fomc-decision/",
     "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
-    "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "posted_tickers": [
-    "ETH"
+    "ETH",
+    "BTC"
   ]
 }
