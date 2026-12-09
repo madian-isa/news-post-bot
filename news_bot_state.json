@@ -1,8 +1,7 @@
 {
   "date": "2026-12-10",
-  "count": 3,
+  "count": 4,
   "seen_urls": [
-    "https://investinglive.com/cryptocurrency/zcash-continues-to-face-macro-headwinds-despite-improving-adoption-developments-what-s-next/",
     "https://cointelegraph.com/markets/morgan-stanley-bitcoin-etf-trend-outflows-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/383945/morning-minute-ethereum-focuses-on-security-as-ai-threats-rise",
     "https://www.coindesk.com/tech/2026/11/25/solana-developers-move-to-stop-validators-finishing-work-on-blocks-that-already-lost",
@@ -101,11 +100,13 @@
     "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://investinglive.com/cryptocurrency/solana-rebounds-as-quantum-resistant-developments-accelerate-but-the-fed-holds-the-key-to-further-gains/"
+    "https://investinglive.com/cryptocurrency/solana-rebounds-as-quantum-resistant-developments-accelerate-but-the-fed-holds-the-key-to-further-gains/",
+    "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor"
   ],
   "posted_tickers": [
     "BTC",
     "ETH",
-    "SOL"
+    "SOL",
+    "ZEC"
   ]
 }
