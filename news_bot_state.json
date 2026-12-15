@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-15",
-  "count": 7,
+  "date": "2026-12-16",
+  "count": 1,
   "seen_urls": [
-    "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
     "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
     "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
     "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
@@ -101,15 +100,10 @@
     "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
     "https://investinglive.com/cryptocurrency/the-crypto-market-selloff-deepens-as-solana-s-quantum-resistant-progress-awaits-a-macro-turning-point/",
-    "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt"
+    "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+    "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "posted_tickers": [
-    "BTC",
-    "ETH",
-    "ZEC",
-    "USDT",
-    "GENIUS",
-    "SOL",
-    "NEAR"
+    "BTC"
   ]
 }
