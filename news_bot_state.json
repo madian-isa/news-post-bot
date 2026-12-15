@@ -1,8 +1,7 @@
 {
   "date": "2026-12-15",
-  "count": 6,
+  "count": 7,
   "seen_urls": [
-    "https://investinglive.com/cryptocurrency/solana-consolidates-near-recent-lows-as-a-lasting-recovery-hinges-on-the-fed-and-middle-east-developments/",
     "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
     "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
     "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
@@ -101,7 +100,8 @@
     "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
     "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-    "https://investinglive.com/cryptocurrency/the-crypto-market-selloff-deepens-as-solana-s-quantum-resistant-progress-awaits-a-macro-turning-point/"
+    "https://investinglive.com/cryptocurrency/the-crypto-market-selloff-deepens-as-solana-s-quantum-resistant-progress-awaits-a-macro-turning-point/",
+    "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt"
   ],
   "posted_tickers": [
     "BTC",
@@ -109,6 +109,7 @@
     "ZEC",
     "USDT",
     "GENIUS",
-    "SOL"
+    "SOL",
+    "NEAR"
   ]
 }
