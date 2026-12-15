@@ -1,8 +1,7 @@
 {
   "date": "2026-12-15",
-  "count": 5,
+  "count": 6,
   "seen_urls": [
-    "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
     "https://investinglive.com/cryptocurrency/solana-consolidates-near-recent-lows-as-a-lasting-recovery-hinges-on-the-fed-and-middle-east-developments/",
     "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
     "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
@@ -101,13 +100,15 @@
     "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
     "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
     "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors"
+    "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+    "https://investinglive.com/cryptocurrency/the-crypto-market-selloff-deepens-as-solana-s-quantum-resistant-progress-awaits-a-macro-turning-point/"
   ],
   "posted_tickers": [
     "BTC",
     "ETH",
     "ZEC",
     "USDT",
-    "GENIUS"
+    "GENIUS",
+    "SOL"
   ]
 }
