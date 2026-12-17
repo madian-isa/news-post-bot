@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-17",
-  "count": 9,
+  "date": "2026-12-18",
+  "count": 1,
   "seen_urls": [
-    "https://investinglive.com/cryptocurrency/solana-extends-losses-as-quantum-computing-fears-add-to-mounting-macro-pressures-what-s-next/",
     "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
     "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
     "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
@@ -101,17 +100,10 @@
     "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
     "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "posted_tickers": [
-    "ZEC",
-    "ETH",
-    "BTC",
-    "USDT",
-    "OPEN",
-    "ARK",
-    "AAVE",
-    "SOL",
-    "WLD"
+    "ETH"
   ]
 }
