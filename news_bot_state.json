@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-19",
-  "count": 5,
+  "date": "2026-12-20",
+  "count": 1,
   "seen_urls": [
-    "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
     "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
     "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
     "https://investinglive.com/cryptocurrency/zcash-emerges-as-safe-haven-in-the-crypto-space-after-major-quantum-resistant-upgrade/",
@@ -101,13 +100,10 @@
     "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
     "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
+    "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+    "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "posted_tickers": [
-    "ETH",
-    "BTC",
-    "UNI",
-    "ZEC",
-    "ARB"
+    "BTC"
   ]
 }
