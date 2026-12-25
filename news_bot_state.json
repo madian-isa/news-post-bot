@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-25",
-  "count": 6,
+  "date": "2026-12-26",
+  "count": 1,
   "seen_urls": [
-    "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
     "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
     "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -101,14 +100,10 @@
     "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
     "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
     "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-    "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp"
+    "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+    "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "posted_tickers": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "ADA",
-    "XRP",
-    "DOGE"
+    "BTC"
   ]
 }
