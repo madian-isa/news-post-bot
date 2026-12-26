@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-26",
-  "count": 4,
+  "date": "2026-12-27",
+  "count": 1,
   "seen_urls": [
-    "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://investinglive.com/cryptocurrency/solana-rebounds-as-quantum-resistant-developments-accelerate-but-the-fed-holds-the-key-to-further-gains/",
@@ -101,12 +100,10 @@
     "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
     "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
+    "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+    "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
   ],
   "posted_tickers": [
-    "BTC",
-    "ETH",
-    "WLD",
-    "XRP"
+    "BTC"
   ]
 }
