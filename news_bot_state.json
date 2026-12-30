@@ -1,8 +1,7 @@
 {
   "date": "2026-12-31",
-  "count": 4,
+  "count": 5,
   "seen_urls": [
-    "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
     "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
     "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
@@ -101,12 +100,14 @@
     "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
     "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-    "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"
+    "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+    "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "posted_tickers": [
     "BTC",
     "DOGE",
     "ETH",
-    "GENIUS"
+    "GENIUS",
+    "SOL"
   ]
 }
