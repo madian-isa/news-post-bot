@@ -1,8 +1,7 @@
 {
   "date": "2026-12-31",
-  "count": 2,
+  "count": 3,
   "seen_urls": [
-    "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
     "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
@@ -101,10 +100,12 @@
     "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
     "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
+    "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+    "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends"
   ],
   "posted_tickers": [
     "BTC",
-    "DOGE"
+    "DOGE",
+    "ETH"
   ]
 }
