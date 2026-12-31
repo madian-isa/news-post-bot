@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-31",
-  "count": 7,
+  "date": "2027-01-01",
+  "count": 1,
   "seen_urls": [
-    "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
     "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
@@ -101,15 +100,10 @@
     "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
     "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cryptocurrencynews.com/crypto/kucoin-web3-wallet-expands-its-ecosystem-access-through-polymarket-integration/"
+    "https://cryptocurrencynews.com/crypto/kucoin-web3-wallet-expands-its-ecosystem-access-through-polymarket-integration/",
+    "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
   ],
   "posted_tickers": [
-    "BTC",
-    "DOGE",
-    "ETH",
-    "GENIUS",
-    "SOL",
-    "ZEC",
-    "WLD"
+    "BTC"
   ]
 }
