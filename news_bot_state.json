@@ -1,8 +1,7 @@
 {
   "date": "2027-01-03",
-  "count": 2,
+  "count": 3,
   "seen_urls": [
-    "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
     "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
@@ -101,10 +100,12 @@
     "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
     "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
-    "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027"
+    "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+    "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "posted_tickers": [
     "BTC",
-    "ETH"
+    "ETH",
+    "HYPE"
   ]
 }
